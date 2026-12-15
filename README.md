@@ -27,10 +27,15 @@ Small, useful things you can use the same day: Claude skills, templates, mini to
 
 ## Launch checklist
 
+Full playbook: [docs/launch-day.md](docs/launch-day.md).
+
+
 - [ ] Works end to end on a fresh machine or a fresh agent
 - [ ] Page or popup live on product.aifire.co, checked on desktop and phone
 - [ ] Tracking link ready for the newsletter
+- [ ] Social preview image uploaded, repo pinned on the profile
 - [ ] Newsletter blurb: a clear title, what it does in 1–2 sentences, one call to action
+- [ ] Newsletter, X, fanpage and LinkedIn go out in the same 2-hour window (see [launch day](docs/launch-day.md))
 - [ ] Row added to the table above
 - [ ] Result added after 7 days
 

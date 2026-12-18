@@ -2,6 +2,7 @@ const fs=require('fs');const path=require('path');const D=process.argv[2];
 const cards=[
  {id:'ai-news-desk',kicker:'Free Claude skills',title:'AI News Desk',sub:'Find today\'s AI stories with real traction numbers. Get ready-to-post social posts.',chips:['scout-news','write-post','daily-posts']},
  {id:'awesome-claude-video-editing',kicker:'Awesome list',title:'Awesome Claude Video Editing',sub:'Open-source tools that let Claude Code and other agents edit video you already shot.',chips:['Cut','Captions','Shorts','B-roll','Dubbing','MCP editors']},
+ {id:'awesome-voice-md',kicker:'Awesome list',title:'Awesome VOICE.md',sub:'Ready-made VOICE.md files that tell Claude Code, Codex and other agents how to write. 50 voices.',chips:['Sales email','LinkedIn','Landing page','Changelog','Help docs']},
  {id:'1-product-a-day',kicker:'Build in public',title:'1 Product a Day',sub:'One new AI product every day, launched on product.aifire.co and sent in the AI Fire newsletter.',chips:['Pick','Build','Launch','Send','Measure']},
 ];
 for(const c of cards){
